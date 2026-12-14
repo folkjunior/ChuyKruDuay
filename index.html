@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>เข้าสู่ระบบ · ติวครูผู้ช่วย 7 วัน</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f8fe;--sf:#ffffff;--sf2:#e9f1fb;--tx:#132033;--mu:#587089;--ac:#1b6fd6;--ac2:#e0edfc;--on:#ffffff;--bd:#d5e2f1;--no:#c0392b;--nobg:#fdecea;--hl:#f0b43c;--hlbg:#fff6e0;--sh:0 1px 2px rgba(16,40,80,.07),0 8px 24px rgba(16,40,80,.09);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1220;--sf:#111d31;--sf2:#172640;--tx:#e7eefa;--mu:#9db1cf;--ac:#6db1ff;--ac2:#16294a;--on:#051a33;--bd:#263855;--no:#ff8f7a;--nobg:#3a1f1a;--hl:#e6b84f;--hlbg:#2c2614;--sh:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1220;--sf:#111d31;--sf2:#172640;--tx:#e7eefa;--mu:#9db1cf;--ac:#6db1ff;--ac2:#16294a;--on:#051a33;--bd:#263855;--no:#ff8f7a;--nobg:#3a1f1a;--hl:#e6b84f;--hlbg:#2c2614;--sh:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(1200px 500px at 50% -120px,var(--ac2),transparent 70%),var(--bg);color:var(--tx);font:16.5px/1.65 Sarabun,"Noto Sans Thai",system-ui,sans-serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+button,input{font:inherit;color:inherit}
+.top{display:flex;justify-content:flex-end;max-width:440px;margin:0 auto;padding:calc(12px + env(safe-area-inset-top,0px)) 16px 0}
+.ico{width:42px;height:42px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);color:var(--tx);font-size:1.15rem;cursor:pointer}
+.wrap{max-width:440px;margin:0 auto;padding:8px 16px calc(40px + env(safe-area-inset-bottom,0px))}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:20px;padding:24px 20px;box-shadow:var(--sh)}
+h1{font-family:Mali,Sarabun,sans-serif;font-size:1.45rem;line-height:1.3;margin:0 0 4px;letter-spacing:-.01em}
+.sub{margin:0 0 18px;color:var(--mu);font-size:.95rem}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:0 18px;border:0;border-radius:12px;background:var(--ac);color:var(--on);font-weight:600;cursor:pointer;transition:filter .12s,transform .06s}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:scale(.99)}
+.btn.g{background:var(--sf);color:var(--tx);border:1.5px solid var(--bd)}
+.btn.g:hover{border-color:var(--ac);filter:none}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.or{display:flex;align-items:center;gap:10px;margin:18px 0;color:var(--mu);font-size:.85rem}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--bd)}
+.seg{display:flex;gap:4px;padding:4px;margin-bottom:14px;background:var(--sf2);border-radius:12px}
+.seg button{flex:1;min-height:40px;border:0;border-radius:9px;background:transparent;color:var(--mu);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--sf);color:var(--tx);font-weight:600;box-shadow:0 1px 2px rgba(16,40,80,.12)}
+label{display:block;margin:10px 0 4px;font-size:.9rem;font-weight:600}
+input{display:block;width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--bd);border-radius:12px;background:var(--bg);outline:none}
+input:focus{border-color:var(--ac);box-shadow:0 0 0 3px var(--ac2)}
+.pw{position:relative}
+.pw input{padding-right:78px}
+.pw button{position:absolute;right:6px;top:6px;height:36px;padding:0 12px;border:0;border-radius:9px;background:var(--sf2);color:var(--mu);font-size:.85rem;cursor:pointer}
+.msg{min-height:1.5em;margin:10px 0 2px;font-size:.92rem}
+.msg.err{color:var(--no)}.msg.ok{color:var(--ac)}
+#go{margin-top:6px}
+.lnk{display:block;margin:12px auto 0;padding:6px 10px;border:0;background:none;color:var(--ac);font-size:.92rem;cursor:pointer;text-decoration:underline}
+.note{margin:0 0 14px;padding:10px 12px;border-left:4px solid var(--hl);background:var(--hlbg);border-radius:10px;font-size:.9rem}
+.guest{display:block;text-align:center;padding:10px;color:var(--mu);font-size:.93rem}
+.guest b{color:var(--ac)}
+.fine{margin:6px 0 0;text-align:center;color:var(--mu);font-size:.8rem}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="top"><button id="thm" class="ico" type="button" aria-label="สลับโหมดสว่าง/มืด" title="สลับโหมดสว่าง/มืด">◐</button></div>
+<main class="wrap">
+<section class="card" aria-labelledby="ttl">
+  <h1 id="ttl">ติวครูผู้ช่วย 7 วัน</h1>
+  <p class="sub">เข้าสู่ระบบเพื่อเก็บความคืบหน้าและสถิติของคุณ ใช้ต่อได้ทุกเครื่อง</p>
+
+  <div id="cfg" class="note" hidden>ยังไม่ได้ตั้งค่า Firebase (ดูวิธีใน README) ตอนนี้ยังล็อกอินไม่ได้ แต่กด "ใช้แบบแขก" ด้านล่างเพื่อลองใช้แอปได้</div>
+  <div id="inapp" class="note" hidden>ดูเหมือนคุณเปิดลิงก์จากในแอป (เช่น LINE หรือ Facebook) การล็อกอินด้วย Google มักถูกบล็อกในหน้านี้ ให้เปิดลิงก์ด้วย Chrome หรือ Safari หรือสมัครด้วยอีเมลแทน</div>
+
+  <button id="g" class="btn g" type="button">ดำเนินการต่อด้วย Google</button>
+  <div class="or"><span>หรือใช้อีเมล</span></div>
+
+  <form id="f" novalidate>
+    <div class="seg" role="group" aria-label="เลือกโหมด">
+      <button type="button" id="tIn" aria-pressed="true">เข้าสู่ระบบ</button>
+      <button type="button" id="tUp" aria-pressed="false">สมัครสมาชิก</button>
+    </div>
+    <label for="em">อีเมล</label>
+    <input id="em" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false">
+    <label for="pw">รหัสผ่าน</label>
+    <div class="pw"><input id="pw" type="password" autocomplete="current-password"><button id="sh" type="button" aria-pressed="false">แสดง</button></div>
+    <p id="msg" class="msg" role="status" aria-live="polite"></p>
+    <button id="go" class="btn" type="submit">เข้าสู่ระบบ</button>
+    <button id="fg" class="lnk" type="button">ลืมรหัสผ่าน?</button>
+  </form>
+
+  <div class="or"></div>
+  <a id="guest" class="guest" href="app.html"><b>ใช้แบบแขก</b> (เก็บความคืบหน้าในเครื่องนี้เท่านั้น)</a>
+  <p class="fine">ระบบเก็บอีเมล ชื่อบัญชี และความคืบหน้าการฝึกของคุณ เพื่อซิงก์ข้ามเครื่องเท่านั้น</p>
+</section>
+</main>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+// ธีมสว่าง/มืด (ใช้คีย์เดียวกับแอป)
+(function(){try{var d=document.documentElement,k="kru-theme",b=$("thm"),t=null;try{t=localStorage.getItem(k)}catch(e){}if(t)d.setAttribute("data-theme",t);
+function cur(){return d.getAttribute("data-theme")||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}
+function ic(){b.textContent=cur()==="dark"?"☀":"☾"}
+b.onclick=function(){var n=cur()==="dark"?"light":"dark";d.setAttribute("data-theme",n);try{localStorage.setItem(k,n)}catch(e){}ic()};ic()}catch(e){}})();
+
+var ERR={
+ "auth/invalid-credential":"อีเมลหรือรหัสผ่านไม่ถูกต้อง","auth/wrong-password":"อีเมลหรือรหัสผ่านไม่ถูกต้อง","auth/user-not-found":"อีเมลหรือรหัสผ่านไม่ถูกต้อง",
+ "auth/invalid-email":"รูปแบบอีเมลไม่ถูกต้อง","auth/missing-email":"กรุณากรอกอีเมล","auth/missing-password":"กรุณากรอกรหัสผ่าน",
+ "auth/email-already-in-use":"อีเมลนี้สมัครไว้แล้ว ลองเข้าสู่ระบบแทน","auth/weak-password":"รหัสผ่านต้องยาวอย่างน้อย 6 ตัวอักษร",
+ "auth/popup-closed-by-user":"ปิดหน้าต่างล็อกอินก่อนเสร็จ ลองอีกครั้ง","auth/cancelled-popup-request":"ลองอีกครั้ง",
+ "auth/popup-blocked":"เบราว์เซอร์บล็อกหน้าต่างป๊อปอัป อนุญาตป๊อปอัปแล้วลองใหม่",
+ "auth/network-request-failed":"เชื่อมต่ออินเทอร์เน็ตไม่ได้ ลองอีกครั้ง","auth/too-many-requests":"ลองหลายครั้งเกินไป รอสักครู่แล้วลองใหม่",
+ "auth/unauthorized-domain":"โดเมนนี้ยังไม่ได้อนุญาตใน Firebase (Authentication → Settings → Authorized domains)",
+ "auth/operation-not-allowed":"ยังไม่ได้เปิดวิธีล็อกอินนี้ในคอนโซล Firebase","auth/user-disabled":"บัญชีนี้ถูกระงับ"
+};
+function say(t,ok){var m=$("msg");m.textContent=t||"";m.className="msg"+(t?(ok?" ok":" err"):"")}
+function errMsg(e){return ERR[e&&e.code]||("เกิดข้อผิดพลาด ลองใหม่อีกครั้ง ("+((e&&e.code)||"unknown")+")")}
+function busy(b){["g","go","fg","tIn","tUp"].forEach(function(i){$(i).disabled=b})}
+
+var mode="in";
+function setMode(m){mode=m;$("tIn").setAttribute("aria-pressed",m==="in");$("tUp").setAttribute("aria-pressed",m==="up");
+ $("go").textContent=m==="in"?"เข้าสู่ระบบ":"สมัครสมาชิก";$("pw").setAttribute("autocomplete",m==="in"?"current-password":"new-password");
+ $("fg").hidden=m!=="in";say("")}
+$("tIn").onclick=function(){setMode("in")};$("tUp").onclick=function(){setMode("up")};
+$("sh").onclick=function(){var p=$("pw"),s=p.type==="password";p.type=s?"text":"password";$("sh").textContent=s?"ซ่อน":"แสดง";$("sh").setAttribute("aria-pressed",s)};
+$("guest").onclick=function(){try{sessionStorage.setItem("kru_guest","1")}catch(e){}};
+if(/Line\/|FBAN|FBAV|Instagram|MicroMessenger/i.test(navigator.userAgent))$("inapp").hidden=false;
+
+var started=false;
+function start(FB){
+ if(started)return;started=true;
+ if(!FB.configured){$("cfg").hidden=false;busy(true);return}
+ FB.onAuthStateChanged(FB.auth,function(u){if(u){try{sessionStorage.removeItem("kru_guest")}catch(e){}location.replace("app.html")}});
+ function run(p){say("");busy(true);return p.catch(function(e){say(errMsg(e))}).then(function(){busy(false)})}
+ $("g").onclick=function(){run(FB.signInWithPopup(FB.auth,new FB.GoogleAuthProvider()))};
+ $("f").onsubmit=function(ev){ev.preventDefault();
+  var em=$("em").value.trim(),pw=$("pw").value;
+  if(!em){say("กรุณากรอกอีเมล");$("em").focus();return}
+  if(!pw){say("กรุณากรอกรหัสผ่าน");$("pw").focus();return}
+  if(mode==="up"&&pw.length<6){say(ERR["auth/weak-password"]);$("pw").focus();return}
+  run(mode==="in"?FB.signInWithEmailAndPassword(FB.auth,em,pw):FB.createUserWithEmailAndPassword(FB.auth,em,pw))};
+ $("fg").onclick=function(){var em=$("em").value.trim();
+  if(!em){say("กรอกอีเมลก่อน แล้วกด ลืมรหัสผ่าน อีกครั้ง");$("em").focus();return}
+  say("");busy(true);
+  FB.sendPasswordResetEmail(FB.auth,em).then(function(){say("ถ้าอีเมลนี้มีบัญชี ระบบจะส่งลิงก์ตั้งรหัสผ่านใหม่ให้ (ตรวจในกล่องจดหมายและสแปม)",true)})
+   .catch(function(e){say(errMsg(e))}).then(function(){busy(false)})};
+}
+window.addEventListener("fb-ready",function(){start(window.FB)});
+if(window.FB)start(window.FB);
+setTimeout(function(){if(!started){say("โหลดระบบล็อกอินไม่สำเร็จ ตรวจอินเทอร์เน็ต และต้องเปิดผ่านเว็บเซิร์ฟเวอร์ (ไม่ใช่ไฟล์ file://)")}},8000);
+})();
+</script>
+<script type="module">
+import * as FB from "./firebase-init.js";
+window.FB = FB;
+window.dispatchEvent(new Event("fb-ready"));
+</script>
+</body>
+</html>
