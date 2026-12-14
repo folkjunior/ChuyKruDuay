@@ -13,10 +13,10 @@ import {
 import { getFirestore, doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/13.1.0/firebase-firestore.js";
 
 export const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyCKvP2o97urbnmintOOfHy1BL5uePJKg2M",
+  authDomain: "chuaykruduay-d74b5.firebaseapp.com",
+  projectId: "chuaykruduay-d74b5",
+  appId: "1:234527092042:web:362a5e3e85b691316f25b3"
 };
 
 // ยังไม่ได้ใส่ค่าจริง → หน้าล็อกอินจะแจ้งเตือน และแอปจะทำงานแบบแขกไปก่อน
